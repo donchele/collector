@@ -10,7 +10,9 @@ p,li{color:var(--ink)}
 ul{padding-left:20px}
 li{margin:6px 0}
 a{color:inherit}
-nav{display:flex;gap:18px;font-size:15px;margin-bottom:40px}
+nav{display:flex;align-items:center;gap:18px;font-size:15px;margin-bottom:40px}
 nav a{color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;font-size:14px;color:var(--muted)}
 .meta{color:var(--muted);font-size:14px}
+.brand{display:inline-flex;align-items:center;gap:8px;color:var(--ink)!important;text-decoration:none;font-weight:500;margin-right:auto}
+.brand .mark{width:32px;height:32px}
